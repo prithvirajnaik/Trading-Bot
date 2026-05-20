@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading_bot"
+version = "0.1.0"
+description = "Binance Futures Testnet trading bot CLI."
+authors = [{ name = "Author" }]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "python-binance==1.0.19",
+    "python-dotenv==1.0.1",
+    "colorama==0.4.6"
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest==8.3.5",
+    "pytest-cov==6.1.0"
+]
+
+[project.scripts]
+trading-bot = "cli:main"
+
+[tool.setuptools]
+packages = ["bot"]
+py-modules = ["cli"]

@@ -1,0 +1,10 @@
+# Core dependencies
+python-binance==1.0.19
+python-dotenv==1.0.1
+
+# Optional — enhanced CLI UX (coloured output, confirmation prompts)
+colorama==0.4.6
+
+# Testing
+pytest==8.3.5
+pytest-cov==6.1.0
